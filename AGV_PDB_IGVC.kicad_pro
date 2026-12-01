@@ -665,7 +665,7 @@
         "uuid": "82846ece-8556-4bf8-a325-2d5226ad0564"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-4,0.1uF1,100kOhms1,10k1,24k1,33uH1,C1-3,D1-4,F1-6,L1,R1-2,R4-5,U1-4",
+    "used_designators": "#FLG1-5,#PWR1-4,0.1uF1,100kOhms1,10k1,24k1,33uH1,C1-3,D1-4,F1-6,J1-10,L1,R1-2,R4-5,U1-4",
     "variants": []
   },
   "sheets": [
